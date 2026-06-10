@@ -14,7 +14,7 @@ engine = create_engine(DATABASE_URL)
 
 @app.get("/status")
 def status():
-    return {"message": "Fast API SibonGonzalez Alvaro 0.2"}
+    return {"message": "Fast API SibonGonzalez Alvaro 0.3"}
 
 
 @app.get("/check")
